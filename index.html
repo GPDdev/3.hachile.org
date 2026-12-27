@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | Gunpowder Atlas</title><meta name="description" content="Gunpowder’s projects, research and field notes from Shanghai, Hong Kong and Oxford.">
+<link rel="canonical" href="https://3.hachile.org/"><link rel="icon" href="/assets/gunpowder-avatar.png">
+<link rel="preload" href="/assets/poppins.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{document.documentElement.lang=localStorage.getItem('atlas-lang')||'en'}catch{}</script>
+<script type="module" src="/assets/main.js"></script>
+</head><body class="front">
+<header><a href="/" class="logo" aria-label="Gunpowder"><img class="face" src="/assets/gunpowder-avatar.png" alt=""><b>Gunpowder<i>.</i></b></a>
+<nav><a href="/work/" ><span class="en">Work</span><span class="zh">作品</span></a><a href="/writing/" ><span class="en">Writing</span><span class="zh">文章</span></a><a href="/about/" ><span class="en">About</span><span class="zh">关于</span></a><a href="#contact" ><span class="en">Contact</span><span class="zh">联系</span></a><button class="language"><span class="en">中文</span><span class="zh">EN</span></button></nav>
+<button id="menu" aria-label="Menu" aria-controls="drawer" aria-expanded="false"></button></header>
+<dialog id="drawer"><button class="close" aria-label="Close">×</button><small>Navigation <button class="language"><span class="en">中文</span><span class="zh">EN</span></button></small>
+<nav><a href="/" aria-current="page"><span class="en">Home</span><span class="zh">首页</span></a><a href="/work/" ><span class="en">Work</span><span class="zh">作品</span></a><a href="/writing/" ><span class="en">Writing</span><span class="zh">文章</span></a><a href="/about/" ><span class="en">About</span><span class="zh">关于</span></a><a href="#contact" ><span class="en">Contact</span><span class="zh">联系</span></a></nav><small>Elsewhere</small><a href="https://blog.hachile.org/">Blog ↗</a><a href="https://cv.hachile.org/">CV ↗</a><a href="https://github.com/GPDdev">GitHub ↗</a></dialog>
+<main>
+<section class="hero">
+ <div class="field"><canvas aria-hidden="true"></canvas>
+ <h1><span data-word="Proof">Proof</span> <span data-word="Motion">Motion</span> <span data-word="Signal">Signal</span> <span data-word="Build">Build</span> <span data-word="System">System</span></h1></div>
+ <small class="local">LOCAL <time></time></small>
+ <small class="motto">From campus → real world</small><a class="scroll" href="#current"><span class="en">Scroll ↓</span><span class="zh">向下滚动 ↓</span></a>
+</section>
+<section id="current">
+ <div class="atlas">
+  <div class="planet"><canvas tabindex="0" aria-label="Rotate the globe with the arrow keys / 方向键旋转地球"></canvas><button data-city="0"><span class="en">Shanghai</span><span class="zh">上海</span></button><button data-city="1"><span class="en">Hong Kong</span><span class="zh">香港</span></button><button data-city="2"><span class="en">Oxford</span><span class="zh">牛津</span></button></div>
+  <h2><span class="en"><em>An ongoing</em>Experiment<em>in the real</em>World</span><span class="zh">一场持续进行的<br>真实世界实验</span></h2>
+  <aside>Local time: <time class="seconds"></time><br>Time zone: &nbsp;UTC+08:00</aside>
+  <output>LAT —<br>LON —</output>
+  <div class="bio"><span class="en">I’m Gunpowder. I study robotics in Shanghai and build tools for everyday life.</span><span class="zh">我是 Gunpowder，在上海学机器人，也写日常用得上的小工具。</span>
+  <p><span class="en">Now at</span><span class="zh">就读于</span> <a href="https://cv.hachile.org/"><span class="en">Tongji University</span><span class="zh">同济大学</span></a></p><div><button data-city="0"><span class="en">Shanghai</span><span class="zh">上海</span></button><button data-city="1"><span class="en">Hong Kong</span><span class="zh">香港</span></button><button data-city="2"><span class="en">Oxford</span><span class="zh">牛津</span></button></div></div>
+ </div>
+</section>
+<dialog id="city"><button class="close" aria-label="Close">×</button>
+<article hidden><h3><span class="en">Shanghai</span><span class="zh">上海</span></h3>
+<img loading="lazy" src="/assets/metro.webp" alt="">
+<a href="https://github.com/GPDdev/Shanghai-Metro-Planner"><span class="en">Shanghai Metro Planner</span><span class="zh">上海地铁换乘指南</span> ↗</a></article><article hidden><h3><span class="en">Hong Kong</span><span class="zh">香港</span></h3>
+<div class="ticket">MTR<br>紅磡 → 金鐘</div>
+<a href="https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/"><span class="en">At the MTR gates, do passengers know how they can pay?</span><span class="zh">排到港铁闸机前，乘客知道能用哪种支付方式吗？</span> ↗</a></article><article hidden><h3><span class="en">Oxford</span><span class="zh">牛津</span></h3>
+<img loading="lazy" src="/assets/cherwell-rainbows.jpg" alt="">
+<a href="https://blog.hachile.org/posts/oxford-lawns-and-rainbows/"><span class="en">Lawns, rainbows and a university without walls</span><span class="zh">草坪、彩虹，和一座没有围墙的大学</span> ↗</a></article>
+<div><button aria-label="Previous">←</button><button aria-label="Next">→</button></div></dialog>
+<section class="directory">
+ <small><span class="en">Index / Explore further</span><span class="zh">索引 / 继续探索</span><span>Build. Write. Become.</span></small>
+
+ <a href="/work/"><small>01</small><div><b><span class="en">Work</span><span class="zh">作品</span></b><p><span class="en">Projects & experiments</span><span class="zh">项目与实验</span></p></div>
+ <figure><img loading="lazy" src="/assets/metro.webp" alt=""><figcaption><span class="en">Shanghai Metro Planner</span><span class="zh">上海地铁换乘指南</span></figcaption></figure>↗</a>
+ <a href="/writing/"><small>02</small><div><b><span class="en">Writing</span><span class="zh">文章</span></b><p><span class="en">Writing & field notes</span><span class="zh">文章与手记</span></p></div>
+ <figure><img loading="lazy" src="/assets/wolfson-lawn.jpg" alt=""><figcaption><span class="en">From the notebook</span><span class="zh">牛津游记</span></figcaption></figure>↗</a>
+ <a href="/about/"><small>03</small><div><b><span class="en">About</span><span class="zh">关于</span></b><p><span class="en">Background & approach</span><span class="zh">经历与方法</span></p></div>
+ <figure><img loading="lazy" src="/assets/gunpowder-hero.webp" alt=""><figcaption>Gunpowder</figcaption></figure>↗</a>
+ <small><span class="en">An ongoing experiment</span><span class="zh">实验仍在继续</span><a href="#contact">↓ <span class="en">Keep in touch</span><span class="zh">保持联系</span></a></small>
+</section></main>
+<footer id="contact"><div class="contact">
+<h2><img class="face" src="/assets/gunpowder-avatar.png" alt=""> <span class="en">Let’s make<br>something real.</span><span class="zh">一起动手，<br>做点东西。</span><span class="arrow">→</span></h2>
+<div class="line"><a class="ball" href="mailto:hejiale.ai@outlook.com"><span class="en">Get in touch</span><span class="zh">联系我</span></a></div>
+<a class="pill" href="mailto:hejiale.ai@outlook.com">Email</a><a class="pill" href="https://home.hachile.org/#discussion"><span class="en">Discussion</span><span class="zh">留言区</span></a></div>
+<div class="credits"><div><small>Version</small>2026 © Gunpowder</div><div><small>Local time</small><time></time> UTC+08:00</div><a href="https://github.com/GPDdev">GitHub</a></div></footer>
+</body></html>
